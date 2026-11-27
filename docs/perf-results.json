@@ -1,0 +1,167 @@
+{
+  "environment": {
+    "note": "Throttled desktop Chrome (headless), not a real phone",
+    "chrome": "157.0.8103.79",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1355U",
+    "node": "v24.15.0",
+    "viewport": "390x844 @2x, touch emulation"
+  },
+  "results": [
+    {
+      "cpuThrottling": "1x",
+      "idleBaseline": {
+        "frameIntervalMs": {
+          "n": 181,
+          "median": 16.7,
+          "p95": 16.7,
+          "max": 17.3
+        },
+        "framesOver25ms": 0,
+        "longTasks": 0
+      },
+      "typing": {
+        "keystrokeToNextFrameMs": {
+          "n": 39,
+          "median": 5.3,
+          "p95": 19.7,
+          "max": 22.7
+        },
+        "longTasks": {
+          "count": 0,
+          "n": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        }
+      },
+      "scroll": {
+        "distancePx": 18000,
+        "frameIntervalMs": {
+          "n": 715,
+          "median": 16.7,
+          "p95": 16.7,
+          "max": 17.9
+        },
+        "framesOver25ms": 0,
+        "longTasks": {
+          "count": 0,
+          "n": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "cpuProfile": {
+          "sampledMs": 11979,
+          "idlePct": 93,
+          "browserNativePct": 6,
+          "garbageCollectorPct": 0,
+          "appJsPct": 1
+        }
+      }
+    },
+    {
+      "cpuThrottling": "4x",
+      "idleBaseline": {
+        "frameIntervalMs": {
+          "n": 182,
+          "median": 16.7,
+          "p95": 16.8,
+          "max": 17.4
+        },
+        "framesOver25ms": 0,
+        "longTasks": 0
+      },
+      "typing": {
+        "keystrokeToNextFrameMs": {
+          "n": 39,
+          "median": 26.6,
+          "p95": 60.2,
+          "max": 66.3
+        },
+        "longTasks": {
+          "count": 6,
+          "n": 6,
+          "median": 59,
+          "p95": 69,
+          "max": 69
+        }
+      },
+      "scroll": {
+        "distancePx": 18000,
+        "frameIntervalMs": {
+          "n": 743,
+          "median": 16.7,
+          "p95": 16.7,
+          "max": 17.3
+        },
+        "framesOver25ms": 0,
+        "longTasks": {
+          "count": 0,
+          "n": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "cpuProfile": {
+          "sampledMs": 12898,
+          "idlePct": 54,
+          "browserNativePct": 37,
+          "garbageCollectorPct": 0,
+          "appJsPct": 7
+        }
+      }
+    },
+    {
+      "cpuThrottling": "6x",
+      "idleBaseline": {
+        "frameIntervalMs": {
+          "n": 181,
+          "median": 16.7,
+          "p95": 16.7,
+          "max": 17.3
+        },
+        "framesOver25ms": 0,
+        "longTasks": 0
+      },
+      "typing": {
+        "keystrokeToNextFrameMs": {
+          "n": 39,
+          "median": 44.6,
+          "p95": 100.8,
+          "max": 111.7
+        },
+        "longTasks": {
+          "count": 12,
+          "n": 12,
+          "median": 97,
+          "p95": 140,
+          "max": 140
+        }
+      },
+      "scroll": {
+        "distancePx": 18000,
+        "frameIntervalMs": {
+          "n": 785,
+          "median": 16.7,
+          "p95": 49.9,
+          "max": 99.9
+        },
+        "framesOver25ms": 125,
+        "longTasks": {
+          "count": 2,
+          "n": 2,
+          "median": 65,
+          "p95": 65,
+          "max": 65
+        },
+        "cpuProfile": {
+          "sampledMs": 16920,
+          "idlePct": 29,
+          "browserNativePct": 57,
+          "garbageCollectorPct": 1,
+          "appJsPct": 10
+        }
+      }
+    }
+  ]
+}
